@@ -1,8 +1,8 @@
-# Divine Marie D. Paredes — Curriculum Vitae
+# Divine Marie D. Paredes — Portfolio
 
 Personal portfolio of Divine Marie D. Paredes, BSIT student from Ozamis City. Built with HTML, CSS, JavaScript and Three.js (3D scene).
 
-**Live site:** https://divinemarieparedes.github.io/portfolio/
+**Live site:** https://divinemarieparedes.github.io/curriculum-vitae/
 
 ## Projects
 Each project is hosted in its own repository and linked from the Works section:
