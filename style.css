@@ -228,3 +228,8 @@ footer{display:none}
 #inkbg i{animation:none}
 .pjw{display:flex;flex-direction:column;gap:8px}.pjs .pjw .pj{flex:1}
 .src{align-self:center;color:#ffc2dc;font-size:.85rem;padding:6px}
+
+/* name-fix */
+h1 .l:nth-child(2){background:none!important;animation:none!important}
+.view h1 .l:nth-child(2) span{background:linear-gradient(90deg,#38bdf8,#fff,#ffb3d1,#fff,#38bdf8) 0 0/200%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.view.active h1 .l:nth-child(2) span{animation:up 1s cubic-bezier(.2,.8,.2,1) .15s both,sh 4s linear infinite}
